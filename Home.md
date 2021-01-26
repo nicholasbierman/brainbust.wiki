@@ -1,6 +1,6 @@
 Welcome to the Brainbust app wiki!
 
-This project will be a [Brainscape](https://www.brainscape.com/) clone and is an application that allows users to create assessments and share their knowledge with their friends.
+This project will be a [Brainscape](https://www.brainscape.com/) clone and is an application that allows users to create assessments and share their knowledge with friends.
 
 ## [Feature List](./MVP-Feature-List)
 List of features needed for the minimum viable product, MVP.
