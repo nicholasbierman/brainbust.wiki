@@ -56,5 +56,5 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ## Logout
 As a ****logged-in user****, I want to ****logout via a button on the navigation bar****, so that ****I can hide my account information to the rest of the users on this device****.
 
-## Publish Blog Posts
+## Publish Assessments
 As a ****logged-in user****, I want to ****publish assessments****, so that ****I can share my knowledge with others****.
