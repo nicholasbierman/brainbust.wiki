@@ -63,3 +63,9 @@ As a ****logged-in user****, I want to ****publish quizzes****, so that ****I ca
 2. Once I have created a new quiz, I have the option to add individual questions to that quiz. 
 3. Once I've created a new quiz, it should display on my profile page.
 4. When I'm on the home route, I see a list of public quizzes. 
+
+## Categories for Quizzes
+I want to be able to 
+
+## Search
+As a ****logged-in user****, I want to be able to search for quizzes by either title or category.
