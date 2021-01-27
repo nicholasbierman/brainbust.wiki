@@ -19,3 +19,10 @@ As a ****logged-in user****, I can search for quizzes by title.
 1. When I'm on the main route, I see a search bar near the top of the page.
 2. If there are no matches for my search terms, I see a "No matches found." message. 
 
+
+## Taking Quizzes
+As a logged-in user, I want to be able to take quizzes.
+
+1. Users can take quizzes
+
+
