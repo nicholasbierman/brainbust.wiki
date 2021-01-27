@@ -9,9 +9,7 @@ As a ****logged-in user****, I want to ****publish quizzes****, so that ****I ca
 ## Categories/Subjects
 As a ****logged-in user****, I want to be able to filter quizzes by subject.
 
-1. When I'm on the main route, there is a dropdown list near the top of the page displaying all available categories.
-2. I can filter by a specific category.
-3. There will be some predefined categories as well as some user-defined categories. 
+1. When I'm on the main route, I can filter quizzes by category.
 
 ## Search
 As a ****logged-in user****, I can search for quizzes by title.
