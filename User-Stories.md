@@ -56,5 +56,10 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 ## Logout
 As a ****logged-in user****, I want to ****logout via a button on the navigation bar****, so that ****I can hide my account information to the rest of the users on this device****.
 
-## Publish Assessments
-As a ****logged-in user****, I want to ****publish assessments****, so that ****I can share my knowledge with others****.
+## Publish Quizzes
+As a ****logged-in user****, I want to ****publish quizzes****, so that ****I can share my knowledge with others****.
+
+1. When I'm on the home route, there is a link to a form where I can create a new quiz. 
+2. Once I have created a new quiz, I have the option to add individual questions to that quiz. 
+3. Once I've created a new quiz, it should display on my profile page.
+4. When I'm on the home route, I see a list of public quizzes. 
